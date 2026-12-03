@@ -28,3 +28,6 @@ nav a {
   padding: 18px;
   background: #fff;
 }
+.product-image img[src$="/SY-DR07.jpg"] {
+  transform: scale(1.45);
+}
