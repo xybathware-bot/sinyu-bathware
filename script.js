@@ -5,5 +5,40 @@ function render(){const list=products.filter(p=>category==='All'||p.category===c
 document.querySelectorAll('[data-category]').forEach(b=>b.addEventListener('click',()=>{category=b.dataset.category;document.querySelectorAll('[data-category]').forEach(x=>x.classList.toggle('active',x===b));render()}));
 grid.addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(!b)return;const p=products.find(x=>x.id===b.dataset.id);if(!p)return;document.getElementById('detail-body').innerHTML=`<p class="eyebrow">${escapeHTML(p.category)}</p><h2>${escapeHTML(p.name)}</h2><div class="detail-list"><div>Model: ${escapeHTML(p.model)}</div><div>Material: ${escapeHTML(p.material)}</div><div>Finish: ${escapeHTML(p.finish)}</div></div><p>${escapeHTML(p.description)}</p><a class="btn" href="#contact" id="detail-inquiry">Request a Quote →</a>`;document.getElementById('detail').showModal();document.getElementById('detail-inquiry').addEventListener('click',()=>{document.getElementById('detail').close();document.querySelector('[name=message]').value=`I would like a quotation for ${p.name} (${p.model}). Please share specifications and quotation.\n`;});});
 document.getElementById('close-detail').addEventListener('click',()=>document.getElementById('detail').close());
-document.getElementById('inquiry-form').addEventListener('submit',e=>{e.preventDefault();const note=document.getElementById('form-note');if(!CONTACT_EMAIL){note.textContent='Inquiry email is not configured yet. Please add your verified company sales email in script.js before using this feature.';note.style.color='#a53d2d';return;}const f=new FormData(e.target);const subject='SINYU B2B Product Inquiry';const body=`Name: ${f.get('name')}\nCompany: ${f.get('company')}\nEmail: ${f.get('email')}\n\nRequirements:\n${f.get('message')}`;location.href=`mailto:${encodeURIComponent(CONTACT_EMAIL)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;});
+const inquiryForm = document.getElementById('inquiry-form');
+const inquiryButton = inquiryForm.querySelector('button[type="submit"]');
+const inquiryNote = document.getElementById('form-note');
+const inquiryIntro = document.querySelector('#contact h2')?.nextElementSibling;
+const salesEmail = 'tracy@sinyubath.com';
+
+if (inquiryIntro) inquiryIntro.textContent = 'Send us your product requirements, quantities and destination. We will reply by email.';
+inquiryButton.textContent = 'Send Inquiry →';
+inquiryNote.setAttribute('role', 'status');
+inquiryNote.textContent = 'We use Formspree to process inquiries. You can also email ' + salesEmail + '.';
+
+inquiryForm.addEventListener('submit', async (event) => {
+  event.preventDefault();
+  if (inquiryButton.disabled) return;
+  const inquiry = new FormData(inquiryForm);
+  inquiryButton.disabled = true;
+  inquiryButton.textContent = 'Sending…';
+  inquiryNote.style.color = '';
+  inquiryNote.textContent = 'Sending your inquiry…';
+  try {
+    const response = await fetch('https://formspree.io/f/xzegpplz', {
+      method: 'POST',
+      body: inquiry,
+      headers: { Accept: 'application/json' }
+    });
+    if (!response.ok) throw new Error('Submission failed');
+    inquiryForm.reset();
+    inquiryNote.textContent = 'Thank you. Your inquiry was submitted.';
+  } catch (error) {
+    inquiryNote.style.color = '#a53d2d';
+    inquiryNote.textContent = 'We could not submit your inquiry. Please try again or email ' + salesEmail + '.';
+  } finally {
+    inquiryButton.disabled = false;
+    inquiryButton.textContent = 'Send Inquiry →';
+  }
+});
 document.getElementById('year').textContent=new Date().getFullYear();fetch('products.json').then(r=>{if(!r.ok)throw Error('Unable to load products');return r.json()}).then(data=>{products=data;render()}).catch(()=>grid.textContent='Product catalog temporarily unavailable.');
