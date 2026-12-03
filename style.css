@@ -22,3 +22,9 @@ nav a {
   padding: 18px;
   background: #fff;
 }
+.product-image img[src$="/SY-DR03.jpg"],
+.product-image img[src$="/SY-DR07.jpg"] {
+  object-fit: contain;
+  padding: 18px;
+  background: #fff;
+}
