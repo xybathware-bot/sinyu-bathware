@@ -17,3 +17,8 @@ nav a {
 #home .eyebrow {
   font-size: 20px;
 }
+.product-image img[src$="/SY-DR07.jpg"] {
+  object-fit: contain;
+  padding: 18px;
+  background: #fff;
+}
