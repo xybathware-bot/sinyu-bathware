@@ -47,3 +47,14 @@ nav a {
 .product-card .product-image > img[src^="/assets/SY-BA"] {
   object-fit: contain;
 }
+.product-card .product-image:has(> img[src^="/assets/SY-BM0"]) {
+  background: #fff;
+}
+
+.product-card .product-image > img:is(
+  [src$="/SY-BM01.jpg"],
+  [src$="/SY-BM02.jpg"],
+  [src$="/SY-BM03.jpg"]
+) {
+  transform: scale(0.9);
+}
