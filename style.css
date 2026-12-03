@@ -39,3 +39,11 @@ nav a {
 .product-image img[src$="/SY-DR03.jpg"] {
   object-position: center calc(50% + clamp(20px, 2.2vw, 42px));
 }
+.product-card .product-image:has(> img[src^="/assets/SY-BA"]) {
+  aspect-ratio: 3 / 2;
+  background: #fff;
+}
+
+.product-card .product-image > img[src^="/assets/SY-BA"] {
+  object-fit: contain;
+}
