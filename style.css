@@ -36,3 +36,6 @@ nav a {
   padding: 24px;
   background: #fff;
 }
+.product-image img[src$="/SY-DR03.jpg"] {
+  object-position: center calc(50% + clamp(20px, 2.2vw, 42px));
+}
