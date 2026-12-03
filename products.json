@@ -158,5 +158,105 @@
     "finish": "Chrome",
     "description": "A polished chrome collection with a double towel bar, a toilet roll holder with a top shelf and a square-profile robe hook. Contact us for item-by-item or coordinated set quotations.",
     "image": "/assets/SY-BA08.jpg"
+  },
+  {
+    "id": "sy-dr01",
+    "name": "Brass Pop-Up Basin Waste",
+    "category": "Drains & Fittings",
+    "model": "SY-DR01",
+    "material": "Brass",
+    "finish": "Available on request",
+    "description": "A brass push-button basin waste with a large cap. Ask about overflow options and installation dimensions.",
+    "image": "/assets/SY-DR01.jpg"
+  },
+  {
+    "id": "sy-dr02",
+    "name": "Brass Pop-Up Basin Waste with Basket",
+    "category": "Drains & Fittings",
+    "model": "SY-DR02",
+    "material": "Brass",
+    "finish": "Available on request",
+    "description": "A brass push-button basin waste with a basket. Ask about overflow options and installation dimensions.",
+    "image": "/assets/SY-DR02.jpg"
+  },
+  {
+    "id": "sy-dr03",
+    "name": "Stainless Steel Small-Cap Pop-Up Basin Waste",
+    "category": "Drains & Fittings",
+    "model": "SY-DR03",
+    "material": "Stainless steel",
+    "finish": "Available on request",
+    "description": "A stainless steel basin waste with a small push-button cap. Ask for thread and overflow specifications.",
+    "image": "/assets/SY-DR03.jpg"
+  },
+  {
+    "id": "sy-dr04",
+    "name": "Brass Bottle Trap",
+    "category": "Drains & Fittings",
+    "model": "SY-DR04",
+    "material": "Brass",
+    "finish": "Available on request",
+    "description": "A brass bottle trap for washbasin installations. Ask for inlet and outlet dimensions and matching basin wastes.",
+    "image": "/assets/SY-DR04.jpg"
+  },
+  {
+    "id": "sy-dr05",
+    "name": "Bathtub Waste Assembly",
+    "category": "Drains & Fittings",
+    "model": "SY-DR05",
+    "material": "Available on request",
+    "finish": "Available on request",
+    "description": "A bathtub waste assembly. Ask about included parts and compatible tub dimensions.",
+    "image": "/assets/SY-DR05.jpg"
+  },
+  {
+    "id": "sy-dr06",
+    "name": "155 mm Square Stainless Steel Floor Drain",
+    "category": "Drains & Fittings",
+    "model": "SY-DR06",
+    "material": "Stainless steel",
+    "finish": "Available on request",
+    "description": "A square stainless steel floor drain with a 155 × 155 mm body. Ask for outlet and installation dimensions.",
+    "image": "/assets/SY-DR06.jpg"
+  },
+  {
+    "id": "sy-dr07",
+    "name": "Stainless Steel P-Trap",
+    "category": "Drains & Fittings",
+    "model": "SY-DR07",
+    "material": "Stainless steel",
+    "finish": "Available on request",
+    "description": "A stainless steel P-trap with a G1½ connection. Ask for the full installation drawing.",
+    "image": "/assets/SY-DR07.jpg"
+  },
+  {
+    "id": "sy-dr08",
+    "name": "Stainless Steel Flip-Top Basin Waste",
+    "category": "Drains & Fittings",
+    "model": "SY-DR08",
+    "material": "Stainless steel",
+    "finish": "Available on request",
+    "description": "A stainless steel basin waste with a flip-top cap. Ask for thread and overflow specifications.",
+    "image": "/assets/SY-DR08.jpg"
+  },
+  {
+    "id": "sy-dr09",
+    "name": "100 mm Square Stainless Steel Grate Drain",
+    "category": "Drains & Fittings",
+    "model": "SY-DR09",
+    "material": "Stainless steel",
+    "finish": "Available on request",
+    "description": "A square stainless steel floor drain with a slotted grate and a 100 × 100 mm body. Ask for outlet dimensions.",
+    "image": "/assets/SY-DR09.jpg"
+  },
+  {
+    "id": "sy-dr10",
+    "name": "Tall Brass Bottle Trap",
+    "category": "Drains & Fittings",
+    "model": "SY-DR10",
+    "material": "Brass",
+    "finish": "Available on request",
+    "description": "A tall-body brass bottle trap for washbasins. Ask for inlet, outlet and installation dimensions.",
+    "image": "/assets/SY-DR10.jpg"
   }
 ]
