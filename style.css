@@ -69,3 +69,7 @@ nav a {
     padding: 35px;
     box-sizing: border-box;
 }
+/* Enlarge SY-BM06 */
+.product-card .product-image img[src$="SY-BM06.jpg"] {
+    transform: scale(1.5);
+}
