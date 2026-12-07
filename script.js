@@ -19,7 +19,12 @@ inquiryNote.textContent = 'We use Formspree to process inquiries. You can also e
 inquiryForm.addEventListener('submit', async (event) => {
   event.preventDefault();
   if (inquiryButton.disabled) return;
-  const inquiry = new FormData(inquiryForm);
+ const inquiry = new FormData(inquiryForm);
+if (!inquiry.get('cf-turnstile-response')) {
+  inquiryNote.style.color = '#a53d2d';
+  inquiryNote.textContent = 'Please complete the security verification.';
+  return;
+}
   inquiryButton.disabled = true;
   inquiryButton.textContent = 'Sending…';
   inquiryNote.style.color = '';
@@ -37,6 +42,9 @@ inquiryForm.addEventListener('submit', async (event) => {
     inquiryNote.style.color = '#a53d2d';
     inquiryNote.textContent = 'We could not submit your inquiry. Please try again or email ' + salesEmail + '.';
   } finally {
+  if (window.turnstile) {
+    window.turnstile.reset();
+  }
     inquiryButton.disabled = false;
     inquiryButton.textContent = 'Send Inquiry →';
   }
