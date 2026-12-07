@@ -29,6 +29,36 @@
     "description": "A square-profile basin mixer with a side lever, designed to pair with angular bathroom accessories.",
     "image": "/assets/SY-BM03.jpg"
   },
+    {
+    "id": "sy-bm04",
+    "name": "Square Brass Basin Mixer",
+    "category": "Faucets",
+    "model": "SY-BM04",
+    "material": "Brass body, zinc alloy handle",
+    "finish": "Chrome, Gunmetal Grey",
+    "description": "Modern square single-lever basin mixer with Wanhai cartridge and 60 cm 1/2-inch inlet hoses.",
+    "image": "/assets/SY-BM04.jpg"
+  },
+  {
+    "id": "sy-bm05",
+    "name": "Tall Square Brass Basin Mixer",
+    "category": "Faucets",
+    "model": "SY-BM05",
+    "material": "Brass body, zinc alloy handle",
+    "finish": "Chrome, Gunmetal Grey",
+    "description": "Tall square basin mixer for countertop basins, with Wanhai cartridge and 60 cm 1/2-inch inlet hoses.",
+    "image": "/assets/SY-BM05.jpg"
+  },
+  {
+    "id": "sy-bm06",
+    "name": "Tall Round Brass Basin Mixer",
+    "category": "Faucets",
+    "model": "SY-BM06",
+    "material": "Brass body, zinc alloy handle",
+    "finish": "Chrome, Gunmetal Grey, White, Brushed Gold, Black, Cream White",
+    "description": "Modern tall round basin mixer with a slim single lever, Wanhai cartridge and 60 cm 1/2-inch inlet hoses.",
+    "image": "/assets/SY-BM06.jpg"
+  },
   {
     "id": "sy-bs01",
     "name": "Round Wall-Mounted Bidet Spray Set",
