@@ -46,6 +46,26 @@ main>[hidden]{display:none!important}
 .quote-benefits dl{margin:0}.quote-benefits dt{font-size:17px;line-height:1.35;font-weight:600;color:#16394d;border-top:1px solid #d4dfe3;padding-top:14px}
 .quote-benefits dd{font-size:16px;line-height:1.55;margin:5px 0 14px;color:#475d69}
 @media(max-width:850px){#contact{display:flex;flex-direction:column;gap:0}#contact>div:first-child{display:contents}#contact .quote-benefits{order:2;max-width:none;margin-top:38px}#contact form{margin-top:10px}}
+
+#contact{align-items:start;row-gap:36px}
+.sales-contact,.company-footer address{font-style:normal;line-height:1.65;font-size:16px}
+.sales-contact{margin-top:24px;color:#465f70}
+.sales-contact strong,.sales-contact b,.company-footer strong{display:block;color:#112f43}
+.sales-contact strong{font-size:25px;line-height:1.25}
+.sales-contact span{display:block}
+.sales-contact b,.company-footer strong{font-size:15px;letter-spacing:.4px;margin-bottom:6px}
+.sales-contact dl{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;margin:0 0 22px}
+.sales-contact dd{margin:0;font-weight:600;color:#123b50;overflow-wrap:anywhere}
+#contact .wa-tracy{display:inline-flex;align-items:center;gap:10px;background:#086749;color:white;text-decoration:none;font-weight:600;padding:11px 20px;margin:16px 0 20px;border-radius:3px}
+#contact .wa-tracy:hover{background:#065138}
+#contact .quote-benefits{grid-column:1/-1;max-width:none;margin:0;width:100%}
+.quote-benefits dl{display:grid;grid-template-columns:repeat(3,1fr);column-gap:4%}
+.quote-benefits dt{grid-row:1}
+.company-footer{display:grid;grid-template-columns:1.4fr 1fr;gap:28px 5%;padding:40px 6%;color:#d4e3ea}
+.company-footer strong,.company-footer a{color:white}
+.company-footer a:hover{text-decoration:underline}
+.footer-end{grid-column:1/-1;display:flex;justify-content:space-between;flex-wrap:wrap;border-top:1px solid #ffffff40;padding-top:20px;gap:12px;font-size:14px}
+@media(max-width:850px){#contact{align-items:stretch;row-gap:0}#contact form{margin:28px 0 32px}.quote-benefits dl{display:block}.company-footer{grid-template-columns:1fr}.sales-contact dl{column-gap:12px}}
 </style></head><body><header class="top"><a class="brand" href="#home"><img src="SY%20LOGO.png" alt="SINYU Logo" style="height:80px;width:auto;display:block;"><span style="display:flex;flex-direction:column;justify-content:center;line-height:1.15;"><strong style="font-size:32px;font-style:italic;letter-spacing:2px;color:#071F49;">SINYU</strong><small style="font-size:16px;letter-spacing:2px;color:#071F49;margin-top:5px;">SANITARY WARE</small></span></a><nav aria-label="Main navigation"><a href="#home">Home</a><a href="#about">About Sinyu</a><a href="#capabilities">Quality</a><a href="#categories">Products</a><a href="#contact">Contact</a></nav><a class="nav-cta" href="#contact">Request a Quote ↗</a></header><main>
 <section id="home" class="sy-cover">
 <div><p class="eyebrow">SINYU SANITARY WARE</p>
@@ -84,7 +104,10 @@ main>[hidden]{display:none!important}
 </div>
 <div class="products" id="product-grid"></div>
 <nav class="catalog-pages" aria-label="Product pages"><button id="page-prev" type="button">Previous</button><span id="page-info" aria-live="polite">Page 1</span><button id="page-next" type="button">Next</button></nav></section><section class="contact section" id="contact"><div><p class="eyebrow">GET IN TOUCH</p><h2>Request a quote</h2><p>Send us the product name, finish and quantity you need.<br><a href="mailto:tracy@sinyubath.com">tracy@sinyubath.com</a></p>
-<div class="quote-benefits">
+<address class="sales-contact"><strong>Tracy Xu</strong><span>Business Development Manager</span>
+<a class="wa-tracy" href="https://wa.me/8617724470844" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 17.2A9.7 9.7 0 1 1 7 20.3L2.5 21.5Z"/><path fill="currentColor" stroke="none" d="M8 6.5c-.6 0-1.5 1-1.5 2.4 0 2.7 5 8.6 9.2 8 .9-.2 1.9-1 1.9-2.2 0-.5-2.7-1.7-3-1.6-.5.2-1 1.5-1.5 1.3-1.8-.8-3-2-3.8-3.5-.2-.4 1.2-1.2 1-1.8L9.2 6.7c-.2-.3-.8-.2-1.2-.2Z"/></svg>WhatsApp Tracy ↗</a>
+<dl><dt>Email</dt><dd><a href="mailto:tracy@sinyubath.com">tracy@sinyubath.com</a></dd><dt>Phone</dt><dd><a href="tel:+8617724470844">+86 177 2447 0844</a></dd></dl>
+<b>TAISHAN SINYU SANITARY WARE CO., LTD.</b>Room 2-206, No. 95 Qiaohu Road, Taicheng,<br>Taishan City, Jiangmen, Guangdong 529200, China</address></div><form id="inquiry-form"><label>Your name <input name="name" required maxlength="100" placeholder="Your name"></label><label>Company <input name="company" maxlength="120" placeholder="Company name"></label><label>Your email <input name="email" type="email" required placeholder="name@company.com"></label><label>Product / requirements <textarea name="message" required rows="4" placeholder="Models, materials, finishes, quantity..."></textarea></label><div class="cf-turnstile" data-sitekey="0x4AAAAAAGj3H4L6jaGZ9ng2"></div><button class="btn" type="submit">Prepare Email Inquiry →</button><p class="note" id="form-note">No information is sent to a server from this form. Your email application opens with a draft; you must send it yourself.</p></form><div class="quote-benefits">
 <h3>Product advantages</h3>
 <dl>
 <dt>Material options</dt>
@@ -94,7 +117,7 @@ main>[hidden]{display:none!important}
 <dt>Finish &amp; durability</dt>
 <dd>Match polished chrome or brushed finishes across your collection. Ask us about corrosion test results and warranty terms for your chosen models.</dd>
 </dl>
-</div></div><form id="inquiry-form"><label>Your name <input name="name" required maxlength="100" placeholder="Your name"></label><label>Company <input name="company" maxlength="120" placeholder="Company name"></label><label>Your email <input name="email" type="email" required placeholder="name@company.com"></label><label>Product / requirements <textarea name="message" required rows="4" placeholder="Models, materials, finishes, quantity..."></textarea></label><div class="cf-turnstile" data-sitekey="0x4AAAAAAGj3H4L6jaGZ9ng2"></div><button class="btn" type="submit">Prepare Email Inquiry →</button><p class="note" id="form-note">No information is sent to a server from this form. Your email application opens with a draft; you must send it yourself.</p></form></section></main><footer><strong>SINYU SANITARY WARE</strong><span>TAISHAN SINYU SANITARY WARE CO., LTD.</span><span>© <span id="year"></span> SINYU. All rights reserved.</span></footer><dialog id="detail"><button class="close" id="close-detail" aria-label="Close">×</button><div id="detail-body"></div></dialog><script src="catalog-20261223.js" defer></script><script>
+</div></section></main><footer class="company-footer"><address><strong>TAISHAN SINYU SANITARY WARE CO., LTD.</strong>Room 2-206, No. 95 Qiaohu Road, Taicheng,<br>Taishan City, Jiangmen, Guangdong 529200, China</address><address><strong>Tracy Xu</strong><a href="mailto:tracy@sinyubath.com">tracy@sinyubath.com</a><br><a href="tel:+8617724470844">+86 177 2447 0844</a> &nbsp; · &nbsp; <a href="https://wa.me/8617724470844" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></address><div class="footer-end"><a href="https://sinyubath.com/">www.sinyubath.com</a><span>© <span id="year"></span> SINYU. All rights reserved.</span></div></footer><dialog id="detail"><button class="close" id="close-detail" aria-label="Close">×</button><div id="detail-body"></div></dialog><script src="catalog-20261223.js" defer></script><script>
 document.addEventListener('DOMContentLoaded',()=>{
  const list=document.getElementById('products'),title=document.getElementById('range-name');
  const sections=['home','categories','about'].map(id=>document.getElementById(id));
