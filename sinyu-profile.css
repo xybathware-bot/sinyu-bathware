@@ -1,0 +1,14 @@
+.top{padding:0 6%;gap:16px}.top nav{gap:clamp(14px,2vw,36px)}.top nav a,.nav-cta{font-size:16px}.top .brand img{height:68px!important}main [id]{scroll-margin-top:100px}
+.sy-cover,.sy-story,.sy-edit>div{display:grid;align-items:center}
+.sy-cover{grid-template-columns:48% 52%;background:#edf1f3;color:#092742}
+.sy-cover>div{padding:50px 7% 50px 12.5%}
+.sy-cover>img{width:100%;display:block}
+.sy-cover h1{font-size:clamp(36px,4.3vw,82px);letter-spacing:-.045em}
+#home .eyebrow,.sy-story .eyebrow,.sy-edit .eyebrow{font-size:12px;letter-spacing:2px;color:#426678}
+.sy-cover p:not(.eyebrow),.sy-story p:not(.eyebrow){font-size:clamp(16px,1.2vw,21px);line-height:1.65;color:#475d69;max-width:56ch}
+.sy-cover .actions{flex-wrap:wrap;margin:28px 0 0}.sy-cover .btn{font-size:15px;padding:14px 18px}.btn:hover{background:#286177;color:white}
+.sy-story,.sy-edit,.section{padding:clamp(48px,5vw,100px) 6%}
+.sy-story{grid-template-columns:34fr 42fr 18fr;gap:3%}.sy-story img{width:100%;display:block}.sy-story h2{font-size:clamp(28px,2.5vw,48px)}.sy-story h3{margin:24px 0 0;font-size:21px}.sy-story p{margin:12px 0}
+.sy-edit,#contact{background:#f3f5f6}.sy-edit>div{margin-top:30px;grid-template-columns:repeat(3,1fr);gap:2%;align-items:start}.sy-edit a{font-size:18px;font-weight:600}.sy-edit a:hover,#contact a{text-decoration:underline}.sy-edit span{display:grid;place-items:center;background:white;aspect-ratio:1.24;margin-bottom:16px;overflow:hidden}.sy-edit img{width:100%;height:100%;object-fit:cover;min-height:0}.sy-edit a:last-child img{max-width:200px;object-fit:contain}
+@media(max-width:1000px){.nav-cta{display:none}.sy-story{grid-template-columns:1fr 1fr;gap:24px}.sy-story>div{grid-column:1/-1;grid-row:1}.sy-story img{aspect-ratio:4/3;object-fit:cover}}
+@media(max-width:850px){.top{padding:9px 5%;gap:7px}.top .brand img{height:48px!important}.top .brand strong{font-size:23px!important}.top .brand small{font-size:11px!important}.top nav{gap:6px;justify-content:space-between;flex-wrap:wrap}.top nav a{font-size:clamp(12px,3.4vw,16px);padding:6px 0}main [id]{scroll-margin-top:118px}.sy-cover{grid-template-columns:1fr}.sy-cover>div{padding:42px 6%}.sy-cover h1{font-size:clamp(36px,8vw,58px)}.sy-cover .btn{font-size:14px;padding:12px}.sy-story{gap:14px}.sy-edit>div{grid-template-columns:1fr;gap:28px}.sy-edit span{margin-bottom:10px}.sy-edit a:last-child span{aspect-ratio:auto;height:180px}}
