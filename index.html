@@ -80,7 +80,19 @@ main>[hidden]{display:none!important}
 .top nav a{white-space:nowrap}
 @media(max-width:1100px){.top .nav-cta{display:none}}
 @media(max-width:480px){.top nav{justify-content:center;column-gap:16px;row-gap:0}.top nav a{font-size:14px}main [id]{scroll-margin-top:145px}}
-</style></head><body><svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute;pointer-events:none"><defs><filter id="workshop-light" color-interpolation-filters="sRGB" x="0%" y="0%" width="100%" height="100%"><feComponentTransfer><feFuncR type="table" tableValues="0.035 0.232 0.39 0.52 0.635 0.735 0.827 0.915 1"/><feFuncG type="table" tableValues="0.035 0.232 0.39 0.52 0.635 0.735 0.827 0.915 1"/><feFuncB type="table" tableValues="0.035 0.232 0.39 0.52 0.635 0.735 0.827 0.915 1"/></feComponentTransfer><feColorMatrix type="saturate" values="0.93"/></filter></defs></svg><header class="top"><a class="brand" href="#home"><img src="SY%20LOGO.png" alt="SINYU Logo" style="height:80px;width:auto;display:block;"><span style="display:flex;flex-direction:column;justify-content:center;line-height:1.15;"><strong style="font-size:32px;font-style:italic;letter-spacing:2px;color:#071F49;">SINYU</strong><small style="font-size:16px;letter-spacing:2px;color:#071F49;margin-top:5px;">SANITARY WARE</small></span></a><nav aria-label="Main navigation"><a href="#home">Home</a><a href="#about">About Sinyu</a><a href="#categories">Products</a><a href="#capabilities">Quality Assurance</a><a href="#contact">Contact Us</a></nav><a class="nav-cta" href="#contact">Request a Quote ↗</a></header><main>
+#products [hidden]{display:none!important}
+#series-back{display:inline-block;margin:0 0 22px 20px;color:#27566f;font-weight:600}
+#products .series-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.series-tile{border:1px solid #dce4e8;background:white;display:flex;flex-direction:column;justify-content:space-between;transition:border-color .2s}
+.series-tile:hover,.series-tile:focus-visible{border-color:#27566f}
+.series-tile img{display:block;width:100%;aspect-ratio:1.45;object-fit:contain;padding:14px}
+.series-tile>span{display:flex;flex-direction:column;gap:6px;background:#f3f6f7;padding:18px 20px}
+.series-tile strong{font-size:19px;line-height:1.35}.series-tile small{font-size:15px;color:#365a70}
+.kit{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center}
+.kit img{width:100%;max-height:530px;object-fit:contain}
+.kit h3{font-size:25px;margin:0}.part{padding:16px 0;border-top:1px solid #dfe7ec}.part b{font-size:18px}.part p{margin:7px 0;color:#526b75}.part a{font-size:15px;color:#185271;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:850px){#products .series-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.kit{grid-template-columns:1fr;gap:20px}.kit img{max-height:290px}.series-tile>span{padding:12px}.series-tile strong{font-size:16px}.series-tile img{aspect-ratio:1.1;padding:6px}.series-tile small{font-size:14px}}
+@media(max-width:400px){#series-back{font-size:14px;margin-left:10px}}</style></head><body><svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute;pointer-events:none"><defs><filter id="workshop-light" color-interpolation-filters="sRGB" x="0%" y="0%" width="100%" height="100%"><feComponentTransfer><feFuncR type="table" tableValues="0.035 0.232 0.39 0.52 0.635 0.735 0.827 0.915 1"/><feFuncG type="table" tableValues="0.035 0.232 0.39 0.52 0.635 0.735 0.827 0.915 1"/><feFuncB type="table" tableValues="0.035 0.232 0.39 0.52 0.635 0.735 0.827 0.915 1"/></feComponentTransfer><feColorMatrix type="saturate" values="0.93"/></filter></defs></svg><header class="top"><a class="brand" href="#home"><img src="SY%20LOGO.png" alt="SINYU Logo" style="height:80px;width:auto;display:block;"><span style="display:flex;flex-direction:column;justify-content:center;line-height:1.15;"><strong style="font-size:32px;font-style:italic;letter-spacing:2px;color:#071F49;">SINYU</strong><small style="font-size:16px;letter-spacing:2px;color:#071F49;margin-top:5px;">SANITARY WARE</small></span></a><nav aria-label="Main navigation"><a href="#home">Home</a><a href="#about">About Sinyu</a><a href="#categories">Products</a><a href="#capabilities">Quality Assurance</a><a href="#contact">Contact Us</a></nav><a class="nav-cta" href="#contact">Request a Quote ↗</a></header><main>
 <section id="home" class="sy-cover">
 <div><p class="eyebrow">SINYU SANITARY WARE</p>
 <h1>Refined fittings for modern bathrooms</h1>
@@ -112,13 +124,13 @@ main>[hidden]{display:none!important}
 <p>Share your logo, preferred finish and packaging artwork. We check which options are available for each model and confirm minimum order quantities, sample costs and lead times before you order.</p></article>
 </section>
 </section>
-<section class="section" id="products" hidden><a class="back-range" href="#categories">← All categories</a><div class="section-head"><div><h2 id="range-name" tabindex="-1">Product catalogue</h2></div><p>Search by model or filter by collection.</p></div><div class="filters" id="filters"><button class="active" data-category="All">All Products</button><button data-category="Faucets">Faucets</button><button data-category="Showers">Showers</button><button data-category="Bidet Sprayers">Bidet Sprayers</button><button data-category="Accessories">Accessories</button><button data-category="Drains & Fittings">Drains & Fittings</button></div><div class="catalog-toolbar">
-<label for="catalog-search">Search products<input type="search" id="catalog-search" placeholder="Product name or model" autocomplete="off"></label>
+<section class="section" id="products" hidden><a class="back-range" href="#categories">← All categories</a><a hidden id="series-back" href="#products">← All collections</a><div class="section-head"><div><h2 id="range-name" tabindex="-1">Product catalogue</h2></div><p>Choose a collection to see its models.</p></div><div class="filters" id="filters"><button class="active" data-category="All">All Products</button><button data-category="Faucets">Faucets</button><button data-category="Showers">Showers</button><button data-category="Bidet Sprayers">Bidet Sprayers</button><button data-category="Accessories">Accessories</button><button data-category="Drains & Fittings">Drains & Fittings</button></div><div class="catalog-toolbar">
+<label for="catalog-search">Search products<input type="search" id="catalog-search" placeholder="Collection, product or model" autocomplete="off"></label>
 <label for="collection-filter">Collection<select id="collection-filter"><option value="">All collections</option></select></label>
 <p id="catalog-count" class="catalog-count" role="status" aria-live="polite">Loading products…</p>
 </div>
 <div class="products" id="product-grid"></div>
-<nav class="catalog-pages" aria-label="Product pages"><button id="page-prev" type="button">Previous</button><span id="page-info" aria-live="polite">Page 1</span><button id="page-next" type="button">Next</button></nav></section><section class="contact section" id="contact"><div><p class="eyebrow">GET IN TOUCH</p><h2>Request a quote</h2><p>Send us the product name, finish and quantity you need.<br><a href="mailto:tracy@sinyubath.com">tracy@sinyubath.com</a></p>
+<nav class="catalog-pages" hidden aria-label="Product pages"><button id="page-prev" type="button">Previous</button><span id="page-info" aria-live="polite">Page 1</span><button id="page-next" type="button">Next</button></nav></section><section class="contact section" id="contact"><div><p class="eyebrow">GET IN TOUCH</p><h2>Request a quote</h2><p>Send us the product name, finish and quantity you need.<br><a href="mailto:tracy@sinyubath.com">tracy@sinyubath.com</a></p>
 <address class="sales-contact"><strong>Tracy Xu</strong><span>Business Development Manager</span>
 <a class="wa-tracy" href="https://wa.me/8617724470844" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 17.2A9.7 9.7 0 1 1 7 20.3L2.5 21.5Z"/><path fill="currentColor" stroke="none" d="M8 6.5c-.6 0-1.5 1-1.5 2.4 0 2.7 5 8.6 9.2 8 .9-.2 1.9-1 1.9-2.2 0-.5-2.7-1.7-3-1.6-.5.2-1 1.5-1.5 1.3-1.8-.8-3-2-3.8-3.5-.2-.4 1.2-1.2 1-1.8L9.2 6.7c-.2-.3-.8-.2-1.2-.2Z"/></svg>WhatsApp Tracy ↗</a>
 <dl><dt>Email</dt><dd><a href="mailto:tracy@sinyubath.com">tracy@sinyubath.com</a></dd><dt>Phone</dt><dd><a href="tel:+8617724470844">+86 177 2447 0844</a></dd></dl>
@@ -132,37 +144,182 @@ main>[hidden]{display:none!important}
 <dt>Finish &amp; durability</dt>
 <dd>Match polished chrome or brushed finishes across your collection. Ask us about corrosion test results and warranty terms for your chosen models.</dd>
 </dl>
-</div></section></main><footer class="company-footer"><address><strong>TAISHAN SINYU SANITARY WARE CO., LTD.</strong>No. 95 Qiaohu Road, Taicheng,<br>Taishan City, Jiangmen, Guangdong 529200, China</address><address><strong>Tracy Xu</strong><a href="mailto:tracy@sinyubath.com">tracy@sinyubath.com</a><br><a href="tel:+8617724470844">+86 177 2447 0844</a> &nbsp; · &nbsp; <a href="https://wa.me/8617724470844" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></address><div class="footer-end"><a href="https://sinyubath.com/">www.sinyubath.com</a><span>© <span id="year"></span> SINYU. All rights reserved.</span></div></footer><dialog id="detail"><button class="close" id="close-detail" aria-label="Close">×</button><div id="detail-body"></div></dialog><script src="catalog-20261223.js" defer></script><script>
-document.addEventListener('DOMContentLoaded',()=>{
- const list=document.getElementById('products'),title=document.getElementById('range-name');
- const sections=['home','categories','about'].map(id=>document.getElementById(id));
- const tabs=Array.from(document.querySelectorAll('#filters button'));
- const keys=['all','faucets','showers','bidet-sprayers','accessories','drains'];
- function activate(i){
-   title.textContent=i?tabs[i].textContent:'Product catalogue';
-   const field=document.getElementById('catalog-search');
-   field.value='';field.dispatchEvent(new Event('input'));
+</div></section></main><footer class="company-footer"><address><strong>TAISHAN SINYU SANITARY WARE CO., LTD.</strong>No. 95 Qiaohu Road, Taicheng,<br>Taishan City, Jiangmen, Guangdong 529200, China</address><address><strong>Tracy Xu</strong><a href="mailto:tracy@sinyubath.com">tracy@sinyubath.com</a><br><a href="tel:+8617724470844">+86 177 2447 0844</a> &nbsp; · &nbsp; <a href="https://wa.me/8617724470844" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></address><div class="footer-end"><a href="https://sinyubath.com/">www.sinyubath.com</a><span>© <span id="year"></span> SINYU. All rights reserved.</span></div></footer><dialog id="detail"><button class="close" id="close-detail" aria-label="Close">×</button><div id="detail-body"></div></dialog><script>
+const CONTACT_EMAIL='tracy@sinyubath.com';
+let products=[],category='All',page=1,query='',collection='';
+const PAGE_SIZE=24;
+const grid=document.getElementById('product-grid');
+const search=document.getElementById('catalog-search');
+const select=document.getElementById('collection-filter');
+const count=document.getElementById('catalog-count');
+const prev=document.getElementById('page-prev');
+const next=document.getElementById('page-next');
+const pageInfo=document.getElementById('page-info');
+function escapeHTML(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+const el=document.getElementById.bind(document);
+const listing=el('products'),heading=el('range-name'),back=el('series-back');
+const tabs=[...document.querySelectorAll('#filters button')];
+const keys=['all','faucets','showers','bidet-sprayers','accessories','drains'];
+const esc=escapeHTML;
+let groups=[],active=null,loaded=false,failed=false;
+function makeGroups(items){
+ const map=new Map();
+ for(const p of items){
+   const i=tabs.findIndex(t=>t.dataset.category===p.category);
+   const set=!p.collection && /^SY-BA\d\d$/.test(p.model);
+   const title=p.collection||(set?p.model+' · '+p.name.replace(/ Bathroom Accessories$/,''):p.category+' · Individual models');
+   const key=(p.collection || (set?p.model:'individual-'+keys[i])).toLowerCase().replace(/[^a-z0-9]+/g,'-');
+   const id=keys[i]+'/'+key;
+   if(!map.has(id))map.set(id,{id,i,title,set,items:[],parts:[]});
+   const g=map.get(id);g.items.push(p);
+   if(set)g.parts=p.material.split(';').map(line=>line.trim().match(/^(SY-BA\d+-\d+) (.+?): (.+)$/)).filter(Boolean);
  }
- tabs.forEach((tab,i)=>tab.addEventListener('click',()=>{
-   activate(i);
-   history.replaceState(null,'',i?'#products/'+keys[i]:'#products');
- }));
- function show(){
-   const hash=location.hash.slice(1);
-   const catalog=hash==='products'||hash.startsWith('products/');
-   if(hash==='contact')return;
-   list.hidden=!catalog;
-   sections.forEach(el=>el.hidden=catalog);
-   if(catalog){
-     const i=Math.max(0,keys.indexOf(hash.split('/')[1]));
-     tabs[i].click();
-     title.focus({preventScroll:true});
-     window.scrollTo({top:0,behavior:'instant'});
-   }else if(hash){
-     document.getElementById(hash)?.scrollIntoView({block:'start',behavior:'instant'});
-   }else window.scrollTo({top:0,behavior:'instant'});
+ return [...map.values()].sort((a,b)=>a.i-b.i);
+}
+const root=i=>i?'#products/'+keys[i]:'#products';
+const href=g=>'#products/'+g.id;
+const matches=(p,words)=>words.every(w=>[p.name,p.model,p.category,p.collection,p.finish,p.material].join(' ').toLowerCase().includes(w));
+function navigate(hash){if(location.hash===hash)route();else location.hash=hash}
+function route(){
+ if(detail.open)detail.close();
+ const hash=location.hash.slice(1),[base,slug,id]=hash.split('/');
+ if(base==='contact')return;
+ const catalog=base==='products';
+ listing.hidden=!catalog;
+ for(const k of ['home','categories','about'])el(k).hidden=catalog;
+ if(!catalog){
+   if(hash)el(hash)?.scrollIntoView({block:'start',behavior:'instant'});
+   else window.scrollTo({top:0,behavior:'instant'});
+   return;
  }
- window.addEventListener('hashchange',show);
- show();
+ const i=Math.max(0,keys.indexOf(slug));
+ category=tabs[i].dataset.category;
+ const available=groups.filter(g=>!i||g.i===i);
+ active=available.find(g=>g.id===slug+'/'+id)||null;
+ if(available.length===1&&available[0].items.length===1)active=available[0];
+ tabs.forEach((t,k)=>{t.classList.toggle('active',k===i);t.setAttribute('aria-pressed',String(i===k))});
+ select.innerHTML='<option value="">All collections</option>'+available.map(g=>'<option value="'+esc(g.id)+'">'+esc(g.title)+'</option>').join('');
+ select.value=active?.id||'';
+ select.parentElement.hidden=available.length<=1;
+ heading.textContent=active&&available.length>1?active.title:(i?category:'Product collections');
+ back.hidden=!active||available.length<=1;
+ back.href=root(i);
+ listing.querySelector('.section-head>p').textContent=active?'Select a model to view details or request a quote.':'Choose a collection to see its models, or search by product code.';
+ search.value=query='';page=active?1:(history.state?.seriesPage||1);
+ render();
+ heading.focus({preventScroll:true});window.scrollTo({top:0,behavior:'instant'});
+}
+function seriesCard(g){
+ const p=g.items[0],size=g.parts.length||g.items.length;
+ return '<a class="series-tile" href="'+href(g)+'"><img loading="lazy" src="'+esc(p.image)+'" alt=""><span><strong>'+esc(g.title)+'</strong><small>'+size+(size===1?' model':' models')+' &nbsp; →</small></span></a>';
+}
+function setView(g,words){
+ const p=g.items[0];
+ const parts=g.parts.filter(m=>words.every(w=>[m[1],m[2],m[3],p.name,p.finish].join(' ').toLowerCase().includes(w)));
+ if(!parts.length)return '<p class="catalog-empty">No matching models in this set.</p>';
+ return '<div class="kit"><img src="'+esc(p.image)+'" alt="'+esc(p.name)+'"><div><h3>'+esc(p.name)+'</h3><p>Finish · '+esc(p.finish)+'</p>'+parts.map(m=>'<div class="part"><b>'+esc(m[2])+'</b><p>'+esc(m[1])+' · '+esc(m[3])+'</p><a href="#contact" data-part="'+esc(m[1]+' '+m[2])+'">Request a quote →</a></div>').join('')+'<button class="btn" data-id="'+esc(p.id)+'">View complete set →</button></div></div>';
+}
+function render(){
+ if(!loaded){count.textContent=failed?'Catalogue unavailable':'Loading collections…';return}
+ const words=query.trim().toLowerCase().split(/\s+/).filter(Boolean);
+ const filtered=groups.filter(g=>category==='All'||tabs[g.i].dataset.category===category);
+ const list=active?active.items.filter(p=>matches(p,words)):filtered.filter(g=>g.items.some(p=>matches(p,words))||words.every(w=>g.title.toLowerCase().includes(w)));
+ const limit=active?PAGE_SIZE:12;
+ const pages=Math.max(1,Math.ceil(list.length/limit));
+ page=Math.max(1,Math.min(pages,page));
+ const offset=(page-1)*limit,visible=list.slice(offset,offset+limit);
+ grid.classList.toggle('series-grid',!active);
+ const empty='<p class="catalog-empty">No matches found. Try a different model or collection.</p>';
+ if(!active)grid.innerHTML=visible.map(seriesCard).join('')||empty;
+ else if(active.parts.length&&list.length)grid.innerHTML=setView(active,words);
+ else grid.innerHTML=visible.length?visible.map(p=>`<article class="product-card"><div class="product-image${p.collection?' catalog-photo':''}">${p.image?`<img src="${escapeHTML(p.image)}" alt="${escapeHTML(p.name)}" loading="lazy" decoding="async">`:`<span class="placeholder">${escapeHTML(p.category)}</span>`}</div><div class="product-info"><p>${escapeHTML(p.category)}${p.collection?' · '+escapeHTML(p.collection):''}</p><h3>${escapeHTML(p.name)}</h3><p>${escapeHTML(p.model)}</p><button type="button" data-id="${escapeHTML(p.id)}">View Details & Inquire →</button></div></article>`).join(''):'<p class="catalog-empty">No matching products. Try another search or category.</p>';
+
+ const total=active?.parts.length?grid.querySelectorAll('.part').length:list.length;
+ count.textContent=(pages>1?(offset+1)+'–'+Math.min(offset+limit,total)+' of ':'')+total+(active?' model':' collection')+(total===1?'':'s');
+ pageInfo.textContent='Page '+page+' of '+pages;
+ prev.disabled=page===1;next.disabled=page===pages;prev.parentElement.hidden=pages===1;
+}
+tabs.forEach((t,i)=>t.addEventListener('click',()=>navigate(root(i))));
+search.addEventListener('input',()=>{query=search.value;page=1;render()});
+select.addEventListener('change',()=>navigate(select.value?'#products/'+select.value:root(tabs.findIndex(t=>t.dataset.category===category))));
+grid.addEventListener('click',e=>{const a=e.target.closest('[data-part]');if(a)document.querySelector('[name=message]').value='Please quote '+a.dataset.part+' ('+active.items[0].finish+').'});
+back.addEventListener('click',e=>{
+ if(history.state?.fromSeries){e.preventDefault();history.back()}
 });
+grid.addEventListener('click',e=>{
+ const card=e.target.closest('.series-tile');
+ if(!card||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+ e.preventDefault();
+ history.pushState({fromSeries:true},'',card.getAttribute('href'));
+ route();
+});
+function changePage(delta){page+=delta;render();if(!active)history.replaceState({seriesPage:page},'',location.href);document.getElementById('filters').scrollIntoView({block:'start',behavior:'smooth'});}
+prev.addEventListener('click',()=>changePage(-1));next.addEventListener('click',()=>changePage(1));
+function fallbackImage(e){const el=e.target;if(el.tagName==='IMG'){const placeholder=document.createElement('span');placeholder.className='placeholder';placeholder.textContent='Image unavailable';el.replaceWith(placeholder);}}
+grid.addEventListener('error',fallbackImage,true);
+const detail=document.getElementById('detail');
+document.getElementById('detail-body').addEventListener('error',fallbackImage,true);
+grid.addEventListener('click',e=>{
+  const b=e.target.closest('[data-id]');if(!b)return;
+  const p=products.find(x=>x.id===b.dataset.id);if(!p)return;
+  document.getElementById('detail-body').innerHTML=`<p class="eyebrow">${escapeHTML(p.category)}${p.collection?' · '+escapeHTML(p.collection):''}</p><h2>${escapeHTML(p.name)}</h2>${p.image?`<div class="catalog-detail-photo"><img src="${escapeHTML(p.image)}" alt="${escapeHTML(p.name)}"></div>`:''}<div class="detail-list"><div>Model: ${escapeHTML(p.model)}</div><div>Material: ${escapeHTML(p.material)}</div><div>Finish: ${escapeHTML(p.finish)}</div></div><p>${escapeHTML(p.description)}</p><a class="btn" href="#contact" id="detail-inquiry">Request a Quote →</a>`;
+  detail.showModal();
+  document.getElementById('detail-inquiry').addEventListener('click',()=>{
+    detail.close();
+    document.querySelector('[name=message]').value=`I would like a quotation for ${p.name} (${p.model}). Please share specifications and quotation.\n`;
+  });
+});
+document.getElementById('close-detail').addEventListener('click',()=>detail.close());
+
+const inquiryForm = document.getElementById('inquiry-form');
+const inquiryButton = inquiryForm.querySelector('button[type="submit"]');
+const inquiryNote = document.getElementById('form-note');
+const inquiryIntro = document.querySelector('#contact h2')?.nextElementSibling;
+const salesEmail = 'tracy@sinyubath.com';
+
+if (inquiryIntro) inquiryIntro.textContent = 'Send us your product requirements, quantities and destination. We will reply by email.';
+inquiryButton.textContent = 'Send Inquiry →';
+inquiryNote.setAttribute('role', 'status');
+inquiryNote.textContent = 'We use Formspree to process inquiries. You can also email ' + salesEmail + '.';
+
+inquiryForm.addEventListener('submit', async (event) => {
+  event.preventDefault();
+  if (inquiryButton.disabled) return;
+ const inquiry = new FormData(inquiryForm);
+if (!inquiry.get('cf-turnstile-response')) {
+  inquiryNote.style.color = '#a53d2d';
+  inquiryNote.textContent = 'Please complete the security verification.';
+  return;
+}
+  inquiryButton.disabled = true;
+  inquiryButton.textContent = 'Sending…';
+  inquiryNote.style.color = '';
+  inquiryNote.textContent = 'Sending your inquiry…';
+  try {
+    const response = await fetch('https://formspree.io/f/xzegpplz', {
+      method: 'POST',
+      body: inquiry,
+      headers: { Accept: 'application/json' }
+    });
+    if (!response.ok) throw new Error('Submission failed');
+    inquiryForm.reset();
+    inquiryNote.textContent = 'Thank you. Your inquiry was submitted.';
+  } catch (error) {
+    inquiryNote.style.color = '#a53d2d';
+    inquiryNote.textContent = 'We could not submit your inquiry. Please try again or email ' + salesEmail + '.';
+  } finally {
+  if (window.turnstile) {
+    window.turnstile.reset();
+  }
+    inquiryButton.disabled = false;
+    inquiryButton.textContent = 'Send Inquiry →';
+  }
+});
+document.getElementById('year').textContent=new Date().getFullYear();
+window.addEventListener('hashchange',route);
+route();
+fetch('products.json?v=20261224',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{
+ products=data;groups=makeGroups(products);loaded=true;
+ if(location.hash.startsWith('#products'))route();
+}).catch(()=>{failed=true;count.textContent='Catalogue temporarily unavailable.'});
 </script></body></html>
